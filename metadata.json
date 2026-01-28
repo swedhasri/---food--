@@ -1,0 +1,7 @@
+{
+  "name": "Delivro - Premium Food Delivery",
+  "description": "A high-end, mobile-first food delivery application featuring real-time tracking, seamless cart management, and elegant UI components.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
